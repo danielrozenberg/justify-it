@@ -7,28 +7,29 @@
     "type": "git",
     "url": "https://github.com/danielrozenberg/justify-it"
   },
-  "main": "script.js",
   "scripts": {
-    "prebuild": "npm run clean && mkdir dist/",
-    "build": "npm run build:static && npm run build:esbuild",
-    "build:esbuild": "esbuild src/*.ts --bundle --format=esm --sourcemap --outdir=dist/ --out-extension:.js=.mjs",
-    "build:static": " cp -r static/* dist/",
-    "clean": "rm -rf dist/",
+    "build": "npm run clean && npm run build:static && npm run build:esbuild",
+    "build:static": "cp -r static/* dist/",
+    "build:esbuild": "tsx build.ts",
+    "clean": "rm -rf dist/ && mkdir dist/",
     "lint": "eslint ."
   },
   "author": "Daniel Rozenberg",
   "license": "ISC",
   "devDependencies": {
-    "@ianvs/prettier-plugin-sort-imports": "4.7.1",
     "@eslint/js": "10.0.1",
     "@eslint/json": "2.1.1",
+    "@ianvs/prettier-plugin-sort-imports": "4.7.1",
     "@types/webextension-polyfill": "0.12.6",
     "esbuild": "0.28.2",
-    "eslint": "10.13.0",
-    "eslint-config-prettier": "10.1.8",
+    "eslint": "10.16.0",
+    "eslint-config-prettier": "10.1.9",
     "eslint-plugin-prettier": "5.5.7",
-    "prettier": "3.9.10",
+    "globals": "17.15.0",
+    "jsx-dom": "8.1.6",
+    "prettier": "3.10.1",
+    "tsx": "4.23.15",
     "typescript": "6.0.3",
-    "typescript-eslint": "8.72.0"
+    "typescript-eslint": "8.74.0"
   }
 }

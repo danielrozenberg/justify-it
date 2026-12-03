@@ -1,0 +1,23 @@
+body {
+  height: 18rem;
+}
+
+#grantPermissionsContainer {
+  border: 10px solid hwb(0 100% 0%);
+  border-image: repeating-linear-gradient(
+      -45deg,
+      hwb(0 0% 100%),
+      hwb(0 0% 100%) 15px,
+      hwb(42 0% 0%) 15px,
+      hwb(42 0% 0%) 30px
+    )
+    1;
+  margin-top: 12px;
+}
+
+@media (prefers-color-scheme: dark) {
+  body {
+    background-color: hwb(247 13% 83%);
+    color: hwb(240 98% 0%);
+  }
+}

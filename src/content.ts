@@ -4,7 +4,7 @@ import type { Browser } from 'webextension-polyfill';
 import type {
   ActivateOnHostnameMessage,
   MessageToContent,
-} from './types/messages';
+} from './common/messages';
 
 declare const browser: Browser;
 

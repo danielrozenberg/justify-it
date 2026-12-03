@@ -1,0 +1,32 @@
+@scope {
+  @keyframes autohide {
+    from {
+      opacity: 1;
+    }
+    to {
+      opacity: 0;
+    }
+  }
+
+  :scope {
+    all: initial;
+    animation: autohide 200ms ease-out 1000ms forwards;
+    background-color: hwb(0 0% 100% / 0.8);
+    border-radius: 1em;
+    border: 0;
+    color: hwb(0 100% 0%);
+    font-family: system-ui;
+    inset-block-start: 0.5em;
+    inset-inline-end: 0.5em;
+    padding: 1em;
+    position: fixed;
+    transition:
+      background-color 200ms ease-out,
+      color 200ms ease-out;
+
+    &:hover {
+      background-color: hwb(0 0% 100% / 0.2);
+      color: hwb(0 100% 0% / 0.4);
+    }
+  }
+}

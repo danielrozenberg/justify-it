@@ -8,11 +8,11 @@ import {
 } from './common/options';
 
 import type { Browser, Runtime } from 'webextension-polyfill';
-import type { Options, SelectorsByHostnamesRecord } from './common/options';
 import type {
   MessageToBackground,
   ToastNewSelectorMessage,
-} from './types/messages';
+} from './common/messages';
+import type { Options, SelectorsByHostnamesRecord } from './common/options';
 
 declare const browser: Browser;
 

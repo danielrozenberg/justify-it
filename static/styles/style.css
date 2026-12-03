@@ -2,7 +2,7 @@ html,
 body {
   background: transparent;
   box-sizing: border-box;
-  color: #222426;
+  color: hwb(210 13% 85%);
   cursor: default;
   display: flex;
   flex-direction: column;
@@ -23,7 +23,7 @@ body * {
 }
 
 .panel-section-header {
-  border-bottom: 1px solid rgba(0, 0, 0, 0.15);
+  border-bottom: 1px solid hwb(0 0% 100% / 0.15);
   padding: 16px;
 
   & > .text-section-header {
@@ -54,7 +54,7 @@ body * {
     text-align: right;
   }
 
-  & input[type="text"] {
+  & input[type='text'] {
     flex-grow: 1;
   }
 }
